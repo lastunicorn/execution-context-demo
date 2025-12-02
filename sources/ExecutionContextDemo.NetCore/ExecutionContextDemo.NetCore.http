@@ -1,6 +1,0 @@
-@DustInTheWind.ExecutionContextDemo.NetCore_HostAddress = http://localhost:5283
-
-GET {{DustInTheWind.ExecutionContextDemo.NetCore_HostAddress}}/dummy/
-Accept: application/json
-
-###

@@ -1,0 +1,6 @@
+@RootPath = https://localhost:7197
+
+GET {{RootPath}}/api/demo/
+Accept: application/json
+
+###

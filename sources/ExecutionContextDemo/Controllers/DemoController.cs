@@ -5,7 +5,7 @@ using System.Web.Http;
 
 namespace DustInTheWind.ExecutionContextDemo.Controllers
 {
-    public class DummyController : ApiController
+    public class DemoController : ApiController
     {
         // GET api/values
         public async Task<IEnumerable<string>> Get()

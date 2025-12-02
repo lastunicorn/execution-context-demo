@@ -5,7 +5,7 @@ namespace DustInTheWind.ExecutionContextDemo.NetCore.Controllers;
 
 [ApiController]
 [Route("api/[controller]")]
-public class DummyController : Controller
+public class DemoController : Controller
 {
     // GET api/values
     public async Task<IEnumerable<string>> Get()
@@ -14,7 +14,7 @@ public class DummyController : Controller
 
         ValuesUseCase valuesUseCase = new();
         IEnumerable<string> values = await valuesUseCase.Execute()
-            .ConfigureAwait(false);
+            .ConfigureAwait(ConfigureAwaitOptions.ContinueOnCapturedContext);
 
         HttpContext after = HttpContext; // this still has the correct value.
 

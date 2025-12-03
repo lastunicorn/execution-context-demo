@@ -1,4 +1,4 @@
-# Async Execution Context Demo
+# `ConfigureAwait` Demo
 
 This demo shows the impact of calling `ConfigureAwait()` method in ASP.NET vs ASP.NET Core.
 
